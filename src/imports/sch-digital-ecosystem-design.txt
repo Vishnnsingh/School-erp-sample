@@ -1,0 +1,391 @@
+You are a Senior Product Designer with 15+ years of experience designing enterprise SaaS dashboards, EdTech platforms, AI systems, and institutional websites.
+
+Design a complete, production-ready, professional UI/UX system for a modern School Digital Ecosystem platform named “SCH”.
+
+The design must include:
+
+School Website (Public)
+
+Admin Dashboard (Super Admin)
+
+Teacher Dashboard
+
+Parent/Student Dashboard
+
+Result Management System
+
+Child Track AI System
+
+Optional Mobile App UI
+
+Complete Design System
+
+Charts & Analytics
+
+Pricing Page
+
+Use a modern, premium, clean SaaS design style suitable for education institutions.
+
+🎨 DESIGN STYLE REQUIREMENTS
+
+Theme: Modern Premium Institutional SaaS
+Primary Color: Deep Navy (#0F172A)
+Accent: Cyan Blue (#06B6D4)
+Success: Green (#22C55E)
+Warning: Amber (#F59E0B)
+Background: Soft Light (#F8FAFC)
+Card Radius: 12px
+Soft Shadows
+Glassmorphism for dashboard cards
+Light & Dark mode versions
+
+Typography:
+Headings: Poppins / Inter
+Body: Inter
+Clear spacing system (8px grid system)
+
+Use reusable components and auto layout everywhere.
+
+🌐 PUBLIC SCHOOL WEBSITE STRUCTURE
+
+1️⃣ HOME PAGE
+
+Include:
+
+Hero Section with auto sliding banner
+
+CTA buttons (Admission Open, Result, Parent Login)
+
+Animated Counters:
+
+Total Years
+
+Total Students
+
+Total Employees
+
+Top 5 Students (Class wise tab filter)
+
+Top Teacher Highlight Section
+
+Classes Offered (Nursery to 12th cards)
+
+Latest Events Gallery (Grid)
+
+Video Section
+
+Testimonials Slider
+
+Affiliation Details
+
+Footer with quick links + contact + social
+
+2️⃣ ABOUT US
+
+School Overview
+
+Vision & Mission
+
+Core Management Team (Card layout)
+
+Teachers List
+
+Careers Section (Apply Form UI)
+
+Media Coverage
+
+Achievements / Little Secret section
+
+3️⃣ ADMISSION
+
+Step-by-step timeline process
+
+Enquiry Form
+
+Fee Structure Table
+
+Download Brochure
+
+Eligibility Criteria
+
+FAQ Accordion
+
+Guidelines & Policies
+
+Online Registration Form
+
+Submission Success Screen with Download Slip
+
+4️⃣ ACADEMICS
+
+Curriculum
+
+Faculty Listing
+
+Newsletter Archive
+
+Contact Section
+
+5️⃣ STUDENT LIFE
+
+Experiential Learning
+
+Sports
+
+Science Contest
+
+PTM
+
+Annual Function
+
+Child Track Overview
+
+6️⃣ CAMPUS
+
+Location Map
+
+Transport Routes
+
+Uniform Details
+
+Infrastructure Gallery
+
+Lab & Library
+
+Safety & Security
+
+Video Gallery
+
+7️⃣ AFFILIATION PAGE
+
+🔐 ADMIN DASHBOARD (SUPER ADMIN)
+
+Sidebar Navigation:
+Dashboard
+Students
+Teachers
+Result Management
+Child Track AI
+Fees
+Transport
+Feedback
+Content Manager
+AI Insights
+Settings
+
+Dashboard Home Must Include:
+
+Total Students
+
+Attendance %
+
+Fee Collection
+
+Homework Completion %
+
+Top Performers
+
+Alerts
+
+Analytics Section:
+
+Class-wise performance (Bar Chart)
+
+Subject-wise performance (Line Chart)
+
+Teacher rating (Donut Chart)
+
+Fee Pending Analysis
+
+Students Module:
+
+Add / Edit Student
+
+Upload Photo
+
+Assign Class/Section
+
+Parent Details
+
+Attendance
+
+Scholarship Tag
+
+Teachers Module:
+
+Add Teacher
+
+Upload Photo
+
+Assign Subject
+
+Performance Rating
+
+Analytics View
+
+Content Manager:
+
+Upload homepage slider images
+
+Upload thoughts
+
+Add teacher list
+
+Manage events
+
+Manage testimonials
+
+📊 RESULT MANAGEMENT SYSTEM
+
+Admin Panel:
+
+Class wise teacher login
+
+Subject wise mark entry form
+
+Excel upload interface
+
+Edit marks
+
+Publish / Lock Result
+
+Generate PDF (with optional student photo)
+
+Top 3 Student auto detection
+
+Teacher Panel:
+
+Add subject marks
+
+Bulk upload
+
+Performance analytics
+
+Student/Parent View:
+
+Digital report card
+
+Rank (Subject & Overall)
+
+Progress graph
+
+Download PDF
+
+🤖 CHILD TRACK AI SYSTEM
+
+Admin:
+
+Compare HW teacher vs student entry
+
+Student performance AI prediction
+
+Teacher performance dashboard
+
+Feedback analytics
+
+Attendance insights
+
+Complaint system
+
+Teacher Dashboard:
+
+Add syllabus
+
+Add topic
+
+Upload HW/CW daily
+
+Track completion %
+
+Weekly / Monthly reports
+
+Student rating
+
+Charts visualization
+
+Student Dashboard:
+
+View syllabus
+
+Upload HW
+
+Mark CW done
+
+View class rank
+
+View subject rank
+
+Result view
+
+Feedback
+
+Complaint form
+
+Teacher rating
+
+Gamified badges
+
+📱 MOBILE APP UI
+
+Bottom Navigation:
+Home
+Homework
+Result
+Chat
+Profile
+
+🚀 UNIQUE FEATURES UI
+
+AI Performance Prediction Screen
+
+Smart Ranking Algorithm UI
+
+Homework Comparison Screen
+
+Gamified Badges Dashboard
+
+Real-time Attendance Tracking
+
+Smart Feedback Chat Interface
+
+💰 PRICING PAGE
+
+Create 4 pricing cards:
+
+School Website – ₹15000 (1 year service free)
+
+Result Management – ₹15000 + ₹15000/month
+
+Child Track AI – ₹15000 + ₹15000/month
+
+Combo Offer – ₹25000 one-time + service charges
+
+Professional pricing layout with comparison table.
+
+📂 FIGMA FILE STRUCTURE
+
+Create separate pages:
+
+Design System
+
+Website Pages
+
+Admin Dashboard
+
+Result System
+
+Child Track
+
+Mobile App
+
+Components
+
+Charts
+
+Icons
+
+Use reusable components and variants.
+
+Ensure depth-level functionality screens (Empty states, success states, error states, modal forms, analytics screens, filters, search states).
+
+Deliver complete high-fidelity UI with professional spacing and real UI content.
